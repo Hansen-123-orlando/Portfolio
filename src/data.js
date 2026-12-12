@@ -10,7 +10,7 @@ export const profile = {
   resume: './HansenOrlando_Resume.pdf',
   photo: './hansen-orlando.png',
   tagline:
-    'I build enterprise systems with Flutter, ASP.NET Web API and SQL Server — and smart contracts on Ethereum.',
+    'Full-stack developer working across ERP systems, blockchain apps and software quality.',
   statement:
     'I build software end-to-end, from ERP modules that run daily business operations to smart contracts on-chain, with clean code and careful testing that make every release production-ready.',
   summary:
